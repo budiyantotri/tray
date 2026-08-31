@@ -1,0 +1,6 @@
+{
+  "name": "Sulap Video AI",
+  "description": "Aplikasi AI canggih untuk mengubah foto statis menjadi video bergerak sinematik dengan kontrol gerakan kamera, aspek rasio, durasi, dan subtitle otomatis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
